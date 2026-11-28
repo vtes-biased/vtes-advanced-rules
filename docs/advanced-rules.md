@@ -736,8 +736,9 @@ Dunn}'s own "cannot be contested" works the same way, so a second copy may be in
 
 You can never choose to contest a card with yourself. A play or choice that would do so is illegal: a second {Visit from
 the Capuchin} cannot be played, and {Chain of Command} cannot bring out two copies of one unique vampire. Where an
-effect forces the contest instead, the incoming copy is burned, e.g. two {Parmenides} influenced in one turn.[^1-13-3] A
-title claimed by two of one's own vampires is [§5.8.1](#581-printed-titles-granted-titles-contests)'s.
+effect forces the contest instead, the incoming copy is burned, except when the other copy is one a predator holds only
+temporarily: two {Parmenides} influenced in one turn break that hold, and their owner chooses which burns, keeping the
+other.[^1-13-3] A title claimed by two of one's own vampires is [§5.8.1](#581-printed-titles-granted-titles-contests)'s.
 
 #### 1.13.2 Entering contest
 
@@ -4466,7 +4467,8 @@ exemplar cards.
 
 [^1-13-3]: [[PIB
     20121031]](https://usenet.krcg.org/t/vekn-39816/#m35) [[LSJ
-    20040722]](https://usenet.krcg.org/t/z3Tfg9PZVNo/#m5) [[LSJ 20030304]](https://usenet.krcg.org/t/OxPeShSy7dY/#m9)
+    20040722]](https://usenet.krcg.org/t/z3Tfg9PZVNo/#m5) [[LSJ 20030304]](https://usenet.krcg.org/t/OxPeShSy7dY/#m9) [[LSJ
+    20030305]](https://usenet.krcg.org/t/OxPeShSy7dY/#m19)
     [[RTR 20010711]](https://usenet.krcg.org/t/GsI1UyH54jU/#m0) [[LSJ
     20030918]](https://usenet.krcg.org/t/Lae6k2AG-1c/#m5) [[RBK
     contested-cards]](https://archon.vekn.net/help/rules#advanced-rules-contested-cards) — {Visit from the Capuchin},
