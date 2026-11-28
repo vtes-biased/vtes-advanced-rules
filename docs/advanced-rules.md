@@ -2224,7 +2224,7 @@ two.[^4-3-17]
 An effect granting "a strength of X" replaces the base strength; modifiers, including inherent ones, then apply to the
 new base. A later set overwrites the earlier one, e.g. {Erosion} then {Torn Signpost}. A "+X strength" effect adds to
 whichever base is current. A weapon's "current damage" is what it would inflict as a strike by its bearer against a
-generic opponent, so strength and other bonuses in play are not part of it. A strike's damage is fixed when strike
+generic opponent at the default strength of 1, so strength and other bonuses in play are not part of it. A strike's damage is fixed when strike
 resolution begins, e.g. {Shambling Hordes} loses no damage to life burned during that resolution.[^4-4-1]
 
 Additional damage inherits every property of the base damage: type, preventability and source. Aggravated stays
@@ -2577,8 +2577,9 @@ merely grants for the round carries no such limit unless its own text prints one
 #### 4.10.3 Weapon damage
 
 A weapon's "current damage" is the damage it would inflict as a strike by its bearer against a generic opponent at the
-appropriate range.[^4-10-5] Strength and bonuses from the minion or from other cards in play are excluded, and the value
-is fixed when the card naming it is announced, e.g. {Machine Blitz}, {Illegal Search and Seizure}.
+appropriate range, at the default strength of 1: a "strength+1" weapon is worth 2 whoever bears it.[^4-10-5] Strength
+and bonuses from the minion or from other cards in play are excluded, and the value is fixed when the card naming it is
+announced, e.g. {Machine Blitz}, {Illegal Search and Seizure}.
 
 Reading a weapon's damage value is not using the weapon: no restriction or side effect of the weapon applies, so a
 burn-after-use weapon is not burned and a once-per-combat weapon is not spent.[^4-10-6] Such damage is not aggravated
@@ -6332,9 +6333,11 @@ exemplar cards.
     "Weapon once per combat" (G00045) and "Weapon once per round" (G00046), {.44 Magnum}, {Hunger of Marduk}.
 
 [^4-10-5]: [[RTR 19980623]](https://usenet.krcg.org/t/tSpd9dtTElc/#m0) [[LSJ
+    20020702]](https://usenet.krcg.org/t/tkxhhu6hBXE/#m12) [[LSJ
     20020821]](https://usenet.krcg.org/t/o_nBNZraMvE/#m1) [[LSJ 20020904]](https://usenet.krcg.org/t/Qmi4hFk6QqE/#m2)
     [[LSJ 19970224]](https://usenet.krcg.org/t/80KRDjVFkyg/#m1) — {Machine Blitz}, {Concealed Weapon}, {Illegal Search
-    and Seizure}.
+    and Seizure}. LSJ 20010806-1's count of a bearer's own strength (Bianca with {Kali's Fang}: 3) is
+    superseded by LSJ 20020702 ("the current minion's current strength is not an issue"; owner, 2026-11-28).
 
 [^4-10-6]: [[LSJ 20010806-1]](https://usenet.krcg.org/t/PuawBcgSIKI/#m5) — {Machine Blitz}.
 
